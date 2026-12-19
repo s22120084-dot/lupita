@@ -1,0 +1,18 @@
+# Registro de errores que genera la aplicación
+lupita_errores.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Reportes exportados y respaldos de la base de datos con datos reales
+*.xlsx
+*.bak
+datos_*.sql
+
+# Editor / sistema
+.vscode/
+.idea/
+Thumbs.db
